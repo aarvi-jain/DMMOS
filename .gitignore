@@ -1,0 +1,35 @@
+# Secrets & Credentials (NEVER commit)
+.env
+.env.*
+kperson.json
+google_token.json
+**/google_token.json
+*.keystore
+*.jks
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Android / Gradle / IDE
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+build/
+**/build/
+.idea/
+**/.idea/
+*.iml
+local.properties
+**/local.properties
+.cxx/
+captures/
+
+# OS
+.DS_Store
+Thumbs.db
